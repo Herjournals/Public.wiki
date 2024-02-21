@@ -12,15 +12,14 @@
 
 ## Wednesday
 ![image](https://github.com/Herjournals/Public/assets/154573640/4f727337-13fe-4549-aa29-c2cbc5955861)
-
-## Thursday
-![image](https://github.com/Herjournals/Public/assets/154573640/cd3b00ed-2299-48a7-a494-6616dfd8e1e7)
-
-
-
-## Wednesday
 Marketing analytics
 
 ![image](https://github.com/Herjournals/Public/assets/154573640/7442849e-87be-4a55-9c28-39ce749c9053)
 ![image](https://github.com/Herjournals/Public/assets/154573640/d7a2c3ea-970e-479a-8bd5-a6732ebac3cb)
+
+## Thursday
+![image](https://github.com/Herjournals/Public/assets/154573640/cd3b00ed-2299-48a7-a494-6616dfd8e1e7)
+![image](https://github.com/Herjournals/Public/assets/154573640/b491a8a5-1d1b-4bdf-99b0-5b147ab36ae0)
+
+
 
