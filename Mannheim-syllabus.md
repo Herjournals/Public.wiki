@@ -19,6 +19,8 @@ Marketing analytics
 
 ## Thursday
 ![image](https://github.com/Herjournals/Public/assets/154573640/cd3b00ed-2299-48a7-a494-6616dfd8e1e7)
+
+Branding and Brand Management (MKT 663)
 ![image](https://github.com/Herjournals/Public/assets/154573640/b491a8a5-1d1b-4bdf-99b0-5b147ab36ae0)
 
 
