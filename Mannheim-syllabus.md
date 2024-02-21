@@ -1,5 +1,6 @@
-## Schedule 2024-02-19
-![image](https://github.com/Herjournals/Public/assets/154573640/07b3c909-6f64-4781-9314-b29c58d77c39)
+## Schedule 2024-02-22
+![image](https://github.com/Herjournals/Public/assets/154573640/b6dd4269-0dd1-44f2-b50c-fe03f1afc2a9)
+
 
 ## Monday:
 ![image](https://github.com/Herjournals/Public/assets/154573640/0156eb00-d054-43df-b360-884eec565adb)
