@@ -9,7 +9,13 @@
 
 ![image](https://github.com/Herjournals/Public/assets/154573640/2cf81317-fe91-425b-bf1d-046abc73a8ad)
 
+## Wednesday
 ![image](https://github.com/Herjournals/Public/assets/154573640/4f727337-13fe-4549-aa29-c2cbc5955861)
+
+## Thursday
+![image](https://github.com/Herjournals/Public/assets/154573640/cd3b00ed-2299-48a7-a494-6616dfd8e1e7)
+
+
 
 ## Wednesday
 Marketing analytics
