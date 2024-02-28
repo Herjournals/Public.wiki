@@ -12,6 +12,11 @@
 
 ## Wednesday
 ![image](https://github.com/Herjournals/Public/assets/154573640/4f727337-13fe-4549-aa29-c2cbc5955861)
+Customer firm and strategy
+![image](https://github.com/Herjournals/Public/assets/154573640/eed6c810-6499-47a4-bd13-11f2487d8f67)
+![image](https://github.com/Herjournals/Public/assets/154573640/06d92978-e011-4e36-9d0f-715c4c9ee03b)
+
+
 Marketing analytics
 
 ![image](https://github.com/Herjournals/Public/assets/154573640/7442849e-87be-4a55-9c28-39ce749c9053)
