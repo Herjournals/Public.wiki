@@ -6,17 +6,30 @@
 * Dầu gội kaminomoto 1 chai
 * Viên giặt đồ 1 túi
 * dầu dưỡng tóc, đã đặt mua ở amazon
+* Cái xỏ giày, một cái dài một cái mang theo
+* xi đánh giày màu đen, lọ đang đánh dở
+* Bút frixion
+* Các loại mĩ phẩm ở nhà của mẹ
+* 
+
 
 
 ## Đi chợ bên Đức
 * Phơi đồ lót
+* Cây rửa lọ
+* Lọ xả tóc trôi 
+* Túi bọc cơm hộp
+* Giấy nướng bánh
+
 
 
 ## Mua đồ về từ Đức
-* Box sheet cho king size
+* Box sheet cho king size bed
 * Bơ
 * B5
 * Giấm balsaminco
 * Dầu olive
 * Hạt làm bánh mì
+* Tương ớt
+* 
 
