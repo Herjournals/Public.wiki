@@ -5,12 +5,17 @@
 - **Brussels to Zurich:** Direct Flight.
 - **Zurich to Venice:** Direct Flight.
 - **Venice to Mannheim:** Flight to Frankfurt, then ICE Train.
+![image](https://github.com/Herjournals/Public/assets/154573640/162d4529-4c9f-429b-a559-472f319f2862)
+
 
 ---------------
 
 ### March 22: Depart Mannheim to Paris
 - **Transport:** Direct ICE train from Mannheim Hauptbahnhof to Paris Gare de l’Est, departing around 08:00 AM.
 - **Hotel Booking:** Book a hotel in Paris for the nights of March 22, 23, and 24. Look for accommodations central to major attractions like the Louvre or Eiffel Tower for convenience.
+**Book a hotel near by ** Paris Gare de l’Est
+![image](https://github.com/Herjournals/Public/assets/154573640/89379f4e-41a6-4b95-91fb-083da22ce160)
+
 
 ### March 23-24: Explore Paris
 
