@@ -13,10 +13,10 @@ Exam period 1, spring semester 2024
 Monday, 06/10/2024 No time defined
 Examinationform: written exam
 
-### MKT 575 Marketing Strategy for Innovation & Sustainability
+### MKT 663 Branding and Brand Management
 Exam period 1, spring semester 2024
-No time defined
-Examinationform: oral exam
+Thursday, 06/06/2024 No time defined
+Examinationform: written exam
 
 ### MKT 531 Marketing Theory: Consumer Behavior and Decision Making
 Exam period 1, spring semester 2024
@@ -30,6 +30,10 @@ Examinationform: written exam
 [001.A Hörsaal (A 3 Bibl.,Hörsaalgebäude)](https://portal2.uni-mannheim.de/portal2/pages/cm/exa/searchRoomDetail.xhtml?_flowId=showRoomDetail-flow&roomId=3678&roomType=3&context=showRoomDetails&navigationPosition=organisation%2Csearchroom)  
 Prof. Dr. Kraus, Florian
 
+### MKT 575 Marketing Strategy for Innovation & Sustainability
+Exam period 1, spring semester 2024
+No time defined
+Examinationform: oral exam
 
 ### MKT 614 Marketing Communication
 Exam period 1, spring semester 2024
