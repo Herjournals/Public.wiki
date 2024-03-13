@@ -10,8 +10,7 @@
 * xi đánh giày màu đen, lọ đang đánh dở
 * Bút frixion
 * Các loại mĩ phẩm ở nhà của mẹ
-* 
-
+* Cái phơi tất, phơi đồ lót
 
 
 ## Đi chợ bên Đức
@@ -20,6 +19,11 @@
 * Lọ xả tóc trôi 
 * Túi bọc cơm hộp
 * Giấy nướng bánh
+
+## Việc làm khi về nhà
+* Lên trường lấy giấy xin giảm tiền học, lên quận làm thủ tục xin giảm tiền học
+* Đi tẩy lông
+* Đi khám da, khám răng
 
 
 
