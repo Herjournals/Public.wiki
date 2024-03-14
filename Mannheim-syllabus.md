@@ -24,6 +24,7 @@ Customer firm and strategy
 
 
 ## Thursday
+Marketing theory
 ![image](https://github.com/Herjournals/Public/assets/154573640/cd3b00ed-2299-48a7-a494-6616dfd8e1e7)
 
 Branding and Brand Management (MKT 663)
