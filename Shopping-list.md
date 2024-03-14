@@ -11,6 +11,9 @@
 * Bút frixion
 * Các loại mĩ phẩm ở nhà của mẹ
 * Cái phơi tất, phơi đồ lót
+* Set đồ mang đi du lịch
+* Mang hết đồ lót sang cho mẹ
+* Mang quần áo mùa hè sang cho mẹ
 
 
 ## Đi chợ bên Đức
