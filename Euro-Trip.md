@@ -2,9 +2,16 @@
 from Frankfurt(M) Flughafen Fernbf, 21.03.2024 19:24
 to Mannheim Hbf, 21.03.2024 19:55
 ### 22: Thăm Mannheim, nghỉ ngơi
-### 23: Đi công viên Europa 6h33-7h59 ⇛Đã đặt vé
-### 9h chơi ở công viên tới chiều 18h về⇛ Đã đặt vé
+### 23: Đi công viên Europa 6h33-7h59 ⇛Đã đặt vé 
+ 9h chơi ở công viên tới chiều 18h về⇛ Đã đặt vé
 ### 24: Sáng đi tàu tới Pháp 10h19 tới nơi ⇛ Đã đặt vé
+Mannheim Hbf 24.03. ab 06:33 5
+Offenburg 24.03. an 07:32 1
+OFFENBURG 07:50 
+PARIS EST 10:19 
+TGV INOUI 9588 - 2. CLASS
+Square Or Family Lower Deck
+Coach 16 Seat 56
 ### 24: Chiều 17h10 bay từ Pháp qua Barcelona⇛　
 Flight: From Paris-Orly to Barcelona-El Prat Airport. 
 Booking number
