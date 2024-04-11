@@ -1,3 +1,8 @@
+##New courses
+MKT 580 MKT 575 | Marketing Strategy for Innovation & Sustainability
+![image](https://github.com/Herjournals/Public/assets/154573640/c1f9ec9a-f115-4820-a515-41a5d7b09b8a)
+
+
 ## Schedule 2024-03-13
 ![image](https://github.com/Herjournals/Public/assets/154573640/5e835980-22e9-4d3d-a291-390c7dd25fce)
 
